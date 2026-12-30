@@ -186,8 +186,8 @@ mvn test
 
 ## Lab 03 Submission Details
 
-- **Full Name:** `<YOUR_FULL_NAME>`
-- **SST Email:** `<YOUR_SST_EMAIL>`
-- **SST Roll Number:** `<YOUR_SST_ROLL_NUMBER>`
-- **GitHub Repository URL:** `<YOUR_GITHUB_REPOSITORY_URL>`
-- **Full Pushed Commit Hash:** `<FULL_40_CHAR_COMMIT_HASH>`
+- **Full Name:** Rehan Islam
+- **SST Email:** rehan.25bcs10377@sst.scaler.com
+- **SST Roll Number:** 10377
+- **GitHub Repository URL:** https://github.com/RehanIslam09/lab-3-assignment-springboot.git
+- **Full Pushed Commit Hash:** 
